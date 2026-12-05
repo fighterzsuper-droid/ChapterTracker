@@ -577,6 +577,198 @@
           "marking_guide": "8 marks: PV 133,100/(1.1)^3=$100,000 (2); PPE 600,000+25,000+100,000=$725,000 (1); finance expense $10,000 and provision balance $110,000 (2); $12,000 servicing expensed, $35,000 new qualifying component capitalised and old component derecognised if carrying amount can be determined, no invented amount (3)."
         }
       ]
+    },
+    {
+      "id": "fr-b5-ifrs9-ias32-2026-12-05-a",
+      "title": "FR B5 • IFRS 9 & IAS 32 Financial Instruments • Test A",
+      "topic": "B5 — Financial instruments (IFRS 9 / IAS 32)",
+      "description": "40-mark scenario-based test on debt vs equity, effective interest, transaction costs, investments, convertible loans and factoring. Finish the lesson first. Only submit when ready.",
+      "duration_minutes": 50,
+      "published": true,
+      "questions": [
+        {
+          "id": "fi01",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Glen Co holds inventory, trade receivables and an investment in another company's ordinary shares. Which items are financial assets under IAS 32?",
+          "options": [
+            "All three",
+            "Trade receivables and the share investment only",
+            "Inventory and trade receivables only",
+            "The share investment only"
+          ],
+          "answer": 1,
+          "explanation": "Receivables are contractual rights to receive cash and investments in other companies' shares are financial assets. Inventory is a physical, non-financial asset."
+        },
+        {
+          "id": "fi02",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Mason Co has issued irredeemable preference shares with fully discretionary dividends and preference shares mandatorily redeemable for cash in five years. Which statement is correct?",
+          "options": [
+            "Both are equity because they are called shares",
+            "Both are financial liabilities because they pay dividends",
+            "The irredeemable discretionary shares are equity and the mandatorily redeemable shares are a liability",
+            "The redeemable shares are equity and the irredeemable shares are debt"
+          ],
+          "answer": 2,
+          "explanation": "Classification follows the contractual obligation: an obligation to redeem for cash is a financial liability; no redemption obligation with discretionary dividends is equity."
+        },
+        {
+          "id": "fi03",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "On 1 January, Coast Co issues $5m nominal loan notes at a 4% discount and pays $80,000 issue costs. The loan is measured at amortised cost. What is the initial liability?",
+          "options": [
+            "$4,720,000",
+            "$4,800,000",
+            "$4,920,000",
+            "$5,080,000"
+          ],
+          "answer": 0,
+          "explanation": "Initial liability = $5m × 96% − $80,000 transaction costs = $4,720,000."
+        },
+        {
+          "id": "fi04",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Coast Co has an opening loan liability of $4.72m, effective interest rate 9%, and a nominal face value of $5m with 6% coupon payable in arrears. What is the finance expense for the first full year?",
+          "options": [
+            "$300,000",
+            "$450,000",
+            "$424,800",
+            "$124,800"
+          ],
+          "answer": 2,
+          "explanation": "Finance cost uses the opening carrying amount at the effective rate: 4.72m × 9% = $424,800. The coupon is a separate $300,000 cash payment."
+        },
+        {
+          "id": "fi05",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Using Coast Co's loan from the preceding data supplied here: opening liability $4.72m, EIR 9%, cash coupon 6% of $5m paid at year end. What is the closing loan liability?",
+          "options": [
+            "$5,144,800",
+            "$4,844,800",
+            "$4,420,000",
+            "$4,795,200"
+          ],
+          "answer": 1,
+          "explanation": "Closing liability = $4,720,000 + $424,800 effective interest − $300,000 coupon = $4,844,800."
+        },
+        {
+          "id": "fi06",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "A $4m ordinary loan has an 8% nominal coupon but a 10% effective interest rate because it was issued below par. Which amount determines annual cash interest?",
+          "options": [
+            "10% of the carrying amount",
+            "10% of the $4m nominal value",
+            "8% of the carrying amount",
+            "8% of the $4m nominal value"
+          ],
+          "answer": 3,
+          "explanation": "Cash coupon = nominal rate × face value, or 8% × $4m = $320,000, whereas the finance expense uses the EIR."
+        },
+        {
+          "id": "fi07",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "A company issues $1m 4% convertible notes for three years. Similar non-convertible debt yields 8%. Discount factors at 8% for years 1, 2, 3 are 0.926, 0.857, 0.794. Interest is paid annually and principal is repaid at maturity unless converted. What is the initial liability component?",
+          "options": [
+            "$897,080",
+            "$1,000,000",
+            "$928,846",
+            "$102,920"
+          ],
+          "answer": 0,
+          "explanation": "PV debt = 40,000×0.926 + 40,000×0.857 + 1,040,000×0.794 = $897,080. The residual proceeds are equity."
+        },
+        {
+          "id": "fi08",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "A fixed-for-fixed convertible note is issued for $1m cash. The initial liability was correctly calculated as $897,080. What goes into the equity component on issue?",
+          "options": [
+            "$1,000,000",
+            "$897,080",
+            "$102,920",
+            "Nil until shares are actually issued"
+          ],
+          "answer": 2,
+          "explanation": "Equity option = proceeds − debt liability = 1,000,000 − 897,080 = $102,920, recognised immediately as other components of equity."
+        },
+        {
+          "id": "fi09",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "A company buys 10,000 shares held for trading at $4 each, pays $1,000 broker fees, and their year-end fair value is $5.20 each. What is the NET impact on current-year profit or loss from this investment, assuming no dividends?",
+          "options": [
+            "$12,000 gain",
+            "$11,000 gain",
+            "$11,000 loss",
+            "$13,000 gain"
+          ],
+          "answer": 1,
+          "explanation": "FVTPL: fair value gain $52,000−$40,000=$12,000 is recognised in P/L; broker fee $1,000 is also an immediate P/L expense. Net P/L gain $11,000."
+        },
+        {
+          "id": "fi10",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "A non-trading equity investment is irrevocably designated FVOCI. Purchase price $40,000 plus transaction costs $800; year-end fair value $47,000. No dividends. Which gain is recognised?",
+          "options": [
+            "$7,000 gain in P/L",
+            "$6,200 gain in P/L",
+            "$7,000 gain in OCI",
+            "$6,200 gain in OCI"
+          ],
+          "answer": 3,
+          "explanation": "Initial FVOCI equity asset includes costs: $40,800. Year-end fair value $47,000 gives $6,200 gain recorded in OCI."
+        },
+        {
+          "id": "fi11",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "An investment in ordinary debt securities passes the solely-payments-of-principal-and-interest (SPPI) test and is managed both to collect contractual cash flows and sell debt investments. Which category is normally appropriate?",
+          "options": [
+            "Amortised cost",
+            "Fair value through OCI for debt instruments",
+            "Fair value through P/L solely because sales are possible",
+            "Equity, because the holder has invested cash"
+          ],
+          "answer": 1,
+          "explanation": "SPPI plus a hold-to-collect-and-sell business model produces FVOCI classification for debt investments."
+        },
+        {
+          "id": "fi12",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "A company 'sells' $500,000 trade receivables to a factor for $470,000 cash, but must reimburse the factor for unpaid receivables. All risks remain with the seller. How should the transaction be recorded initially?",
+          "options": [
+            "Remove receivables and expense $30,000",
+            "Remove receivables and recognise $470,000 revenue",
+            "Keep receivables and recognise $470,000 financial liability",
+            "Keep receivables and credit retained earnings $470,000"
+          ],
+          "answer": 2,
+          "explanation": "With recourse, risks remain: retain $500,000 receivables and recognise $470,000 cash received as a loan liability. Account for fees/interest separately as appropriate."
+        },
+        {
+          "id": "fi13",
+          "type": "written",
+          "marks": 8,
+          "prompt": "Arden Co issues $10 million nominal 4% loan notes on 1 January 20X7 at a 3% discount and pays $200,000 issue costs. The effective interest rate is 8%. Interest is paid each 31 December. Arden's year end is 31 December.\n\nRequired (8 marks): (a) Calculate and explain the initial carrying amount. (2) (b) Produce a two-year amortised cost working for 20X7 and 20X8 showing opening liability, finance cost, cash coupon and closing liability. (4) (c) State the 20X7 SPL expense and SOFP carrying amount, explaining why the nominal 4% rate cannot be used as the total finance expense. (2).",
+          "marking_guide": "8: net proceeds = $10m×97%−$0.2m=$9.5m (2). 20X7: EIR interest 9.5m×8%=$0.76m, cash coupon 10m×4%=$0.4m, closing $9.86m (2); 20X8 interest 9.86m×8%=$0.7888m, coupon 0.4m, closing $10.2488m (2). 20X7 SPL financing expense $0.76m and SOFP liability $9.86m; 4% gives only cash coupon, 8% incorporates discount/issue costs and later premium (2)."
+        },
+        {
+          "id": "fi14",
+          "type": "written",
+          "marks": 8,
+          "prompt": "Birch Co issues $4 million 5% convertible loan notes on 1 January 20X8. Cash interest is paid annually. At the end of year 3 the holder may choose fixed-number ordinary shares or repayment of $4m cash. Equivalent non-convertible debt yields 8%. Discount factors at 8% for years 1, 2, 3 are 0.926, 0.857 and 0.794.\n\nRequired (8 marks): (a) Calculate the initial liability and equity components, showing the present values of the future cash flows. (4) (b) Calculate year-one effective-interest expense and closing liability. (2) (c) State where the initial equity component is presented and why it is not remeasured each year. (2).",
+          "marking_guide": "8 marks: annual coupon = $4m×5%=$200k; PV 200k×0.926=$185.2k; 200k×0.857=$171.4k; terminal $4.2m×0.794=$3,334.8k; liability $3,691.4k (3). Equity residual $4m−$3,691.4k=$308.6k (1). Finance expense $3,691.4k×8%=$295.312k; closing liability $3,691.4k+$295.312k−$200k=$3,786.712k (2). Equity reserve, not share capital until conversion; fixed equity component not subsequently remeasured (2)."
+        }
+      ]
     }
   ]
 }
