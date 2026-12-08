@@ -1125,6 +1125,198 @@
           "marking_guide": "Downstream PUP: 150,000×40% remaining×25/125=12,000 total; group share 40%=4,800 (2). Upstream profit 90,000−60,000=30,000; one-third remaining=10,000; group share 40%=4,000 (2). Downstream Dr group COS Cr Investment in A 4,800 (1); upstream Dr Share of profit of A Cr group inventory 4,000 (1). Share of A PAT before upstream PUP 200,000×40%=80,000; after 80,000−4,000=76,000 (2). Remove P's $12,000 dividend from group income (investment reduced under equity method; no double counting) (1). $25,000 remains as a group payable to associate because A is not consolidated line by line (1)."
         }
       ]
+    },
+    {
+      "id": "fr-ifrs3-ch23-fv-midyear-2026-12-08-b",
+      "title": "FR IFRS 3 • Chapter 23 Advanced Acquisition Adjustments • Test B",
+      "topic": "IFRS 3 — Chapter 23 Fair Values, Goodwill and Acquisition Adjustments",
+      "description": "40-mark exam-standard continuation test: mid-year acquisition, FV land/plant/inventory, acquired liabilities and intangibles, subsidiary's pre-existing goodwill, bargain purchases, journals and provisional amounts.",
+      "duration_minutes": 55,
+      "published": true,
+      "questions": [
+        {
+          "id": "ch23b01",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "S Co's acquisition-date equity comprises share capital $200k and retained earnings $350k. S's assets already include previously recognised goodwill of $30k from buying a sole-trader business. There are no other FV differences. What identifiable net assets enter the acquiring group's goodwill working?",
+          "options": [
+            "$550k",
+            "$580k",
+            "$520k",
+            "$30k"
+          ],
+          "answer": 2,
+          "explanation": "Existing goodwill recognised in S's individual accounts is not an identifiable asset in P's IFRS 3 goodwill working. Net assets 200+350−30=$520k."
+        },
+        {
+          "id": "ch23b02",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P buys S on 1 July and intends to close S's factory in October at an expected redundancy cost of $80k. S had no present legal or constructive obligation at acquisition. How should the intended cost affect acquisition-date net assets?",
+          "options": [
+            "Deduct $80k from net assets",
+            "Add $80k to consideration",
+            "No acquisition-date liability; record the restructuring cost after acquisition if and when IAS 37 recognition requirements are met",
+            "Recognise a negative goodwill gain"
+          ],
+          "answer": 2,
+          "explanation": "A buyer's intention to restructure alone does not create a liability of S at the acquisition date."
+        },
+        {
+          "id": "ch23b03",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P acquires S on 1 April. S's 1 January retained earnings were $400k and its full-year profit was $240k, earned evenly. What are S's retained earnings at the acquisition date?",
+          "options": [
+            "$640k",
+            "$460k",
+            "$580k",
+            "$400k"
+          ],
+          "answer": 1,
+          "explanation": "Three months' pre-acquisition profit =240×3/12=60; at acquisition RE=400+60=$460k."
+        },
+        {
+          "id": "ch23b04",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "S was acquired on 1 April. A machine's acquisition-date FV uplift is $120k and its remaining useful life is four years. Reporting date is 31 December of the same year. How much EXTRA depreciation is recognised in the group's results since acquisition?",
+          "options": [
+            "$30k",
+            "$22.5k",
+            "$120k",
+            "$7.5k"
+          ],
+          "answer": 1,
+          "explanation": "Annual additional depreciation 120/4=30k; nine months since acquisition, 30×9/12=$22.5k."
+        },
+        {
+          "id": "ch23b05",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "At acquisition S's land has a FV uplift of $40k. The land has not been sold by the reporting date two years later. No further group revaluation is made. How much of the uplift remains in group PPE?",
+          "options": [
+            "$0",
+            "$20k",
+            "$40k",
+            "$8k"
+          ],
+          "answer": 2,
+          "explanation": "Land normally has no depreciation; the whole IFRS 3 uplift remains while the land is held, absent later impairment/revaluation/disposal."
+        },
+        {
+          "id": "ch23b06",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Acquired inventory in S had carrying amount $100k and acquisition-date FV $125k. All the identified inventory was sold to unrelated customers during the next year. What is the impact on the group's post-acquisition profit compared with S's recorded profit?",
+          "options": [
+            "Increase profit $25k",
+            "Reduce profit $25k",
+            "No effect at all",
+            "Increase closing inventory $25k"
+          ],
+          "answer": 1,
+          "explanation": "Uplift +25k is in acquisition net assets; once the inventory is sold, the additional FV becomes group cost of sales and reduces post-acquisition profit by $25k."
+        },
+        {
+          "id": "ch23b07",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Identifiable acquired inventory had FV uplift $25k at acquisition. At reporting date 40% of those same goods are still held. What uplift is left in consolidated inventory and what was charged against post-acquisition profits?",
+          "options": [
+            "Inventory $25k, expense $0",
+            "Inventory $15k, expense $10k",
+            "Inventory $10k, expense $15k",
+            "Inventory $0, expense $25k"
+          ],
+          "answer": 2,
+          "explanation": "Remaining inventory FV adjustment 25×40%=10k; 60% sold, so increased cost of sales reduces post-acquisition profit by 15k."
+        },
+        {
+          "id": "ch23b08",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P acquires S, which has a qualifying PRESENT legal obligation unrecognised in S's own accounts because payment was not probable. Its acquisition-date fair value is $50k and can be reliably measured. How does this affect group net assets on acquisition?",
+          "options": [
+            "Increase net assets $50k",
+            "Reduce net assets $50k and increase goodwill $50k, other things equal",
+            "No entry until the outflow is probable",
+            "Deduct the amount from P's consideration"
+          ],
+          "answer": 1,
+          "explanation": "A qualifying contingent liability of the acquiree is recognised at acquisition; it reduces identifiable net assets and increases goodwill."
+        },
+        {
+          "id": "ch23b09",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P's fair-value consideration is $900k, FV NCI $150k and acquired net identifiable assets $1,100k. After reassessment, all figures are correct. What is recognised at acquisition?",
+          "options": [
+            "Goodwill asset $50k",
+            "Bargain purchase gain $50k in group P/L",
+            "Loss $50k in group P/L",
+            "NCI $0"
+          ],
+          "answer": 1,
+          "explanation": "Goodwill formula 900+150−1100=−50; after reassessing, recognise $50k gain on bargain purchase, not negative goodwill asset."
+        },
+        {
+          "id": "ch23b10",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Four months after acquisition, a previously unavailable report provides evidence that the fair value of land at the ACQUISITION date was $35k higher than the provisional amount. Assuming conditions for measurement-period accounting are satisfied and ignore tax, what happens?",
+          "options": [
+            "Increase goodwill $35k",
+            "Reduce goodwill $35k and increase acquisition net assets $35k retrospectively",
+            "Recognise $35k income in current P/L",
+            "Do nothing"
+          ],
+          "answer": 1,
+          "explanation": "A provisional FV correction relating to acquisition-date facts within the measurement period raises net assets and reduces goodwill retrospectively."
+        },
+        {
+          "id": "ch23b11",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "After the one-year IFRS 3 measurement period, an actual error in the original acquisition-date valuation is discovered. What is the general accounting basis for correcting a material prior-period error?",
+          "options": [
+            "Treat as prospective change in estimate",
+            "Record every change directly against OCI",
+            "Correct retrospectively under IAS 8, subject to its practicability requirements",
+            "Never correct goodwill once acquisition is recorded"
+          ],
+          "answer": 2,
+          "explanation": "A prior-period error is corrected applying IAS 8's retrospective error-correction rules, not as an IFRS 3 measurement-period adjustment."
+        },
+        {
+          "id": "ch23b12",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P acquires 75% of S's 1 million shares, issuing one P share for every three S shares acquired. Each P share has nominal value $1 and acquisition-date fair value $3. Ignoring issue costs, what is the share premium credited when P records the exchange?",
+          "options": [
+            "$250k",
+            "$500k",
+            "$750k",
+            "$1,500k"
+          ],
+          "answer": 1,
+          "explanation": "P shares issued=1m×75%÷3=250k; FV consideration=250k×$3=$750k; nominal share capital=250k×$1=$250k; premium=$500k."
+        },
+        {
+          "id": "ch23b13",
+          "type": "written",
+          "marks": 8,
+          "prompt": "P acquires 80% of S on 1 April 20X8 for $1,150,000. The acquisition-date fair value of NCI is $280,000. S's share capital is $600,000; retained earnings on 1 January were $400,000; and its full-year 20X8 after-tax profit is $240,000, earned evenly. At acquisition land had a FV uplift of $60,000, equipment a FV uplift of $120,000 (remaining life four years, straight-line) and inventory an uplift of $30,000. All identified acquired inventory was sold by 31 December. Ignore deferred tax, impairment and all other adjustments. Required: (a) find acquisition-date retained earnings (1 mark); (b) calculate FV net assets at acquisition and goodwill (3 marks); (c) show a net-assets schedule for 31 December and adjusted post-acquisition movement (3 marks); (d) calculate parent's share of adjusted post-acquisition movement (1 mark).",
+          "marking_guide": "RE at acquisition 400+240×3/12=460k (1). Acquisition FV net assets = share capital 600+RE460+land60+machine120+inventory30=1270k (2). Goodwill = consideration1150+NCI280−NA1270=160k (1). Reporting net assets=SC600+RE640+land60+equipment(120−120/4×9/12=97.5)+inventory0=1397.5k (2). Adjusted post-acq movement=1397.5−1270=127.5k (1). Parent share=80%×127.5=102k (1)."
+        },
+        {
+          "id": "ch23b14",
+          "type": "written",
+          "marks": 8,
+          "prompt": "P buys 70% of S for $260,000 cash and elects the fair value NCI method. Fair value of NCI at acquisition is $110,000. At acquisition, S's share capital is $100,000 and retained earnings are $250,000; S's separate assets include pre-existing goodwill $20,000 recorded from acquiring an unincorporated business. IFRS 3 identifies a previously unrecognised brand at fair value $40,000 and a qualifying present contingent liability of S worth $10,000. P plans to restructure S next year at an anticipated $30,000 cost; no obligation existed at acquisition. Ignore tax. Subsequent impairment of recognised goodwill is 20%. Required: (a) calculate IFRS 3 identifiable net assets and explain three acquisition adjustments (4 marks); (b) calculate goodwill (2 marks); (c) calculate recognised goodwill impairment and split it between P and NCI using full goodwill (2 marks).",
+          "marking_guide": "Identifiable net assets=SC100+RE250−pre-existing goodwill20+brand40−qualifying CL10=360k (3: deductions and addition, total). No provision for merely planned $30k restructure unless present obligation at acquisition (1). Goodwill 260+110−360=10k (2). 20% goodwill impairment=2k; P70%=1.4k and NCI30%=0.6k (2)."
+        }
+      ]
     }
   ]
 }
