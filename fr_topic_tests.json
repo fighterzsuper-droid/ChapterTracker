@@ -961,6 +961,170 @@
           "marking_guide": "Change in S RE $0.5m; less FV extra depreciation $0.25m/5=$0.05m; less PUP $0.15m×1/3×25/125=$0.01m => adjusted post-acquisition $0.44m (3). Group RE $4m +80%×$0.44m=$4.352m (2). NCI $0.7m+20%×$0.44m=$0.788m (2). Eliminate $0.09m intra-group receivable and payable in full (1)."
         }
       ]
+    },
+    {
+      "id": "fr-ias28-associates-2026-12-08-a",
+      "title": "FR IAS 28 • Associates • Exam-standard Test A",
+      "topic": "IAS 28 — Investments in Associates",
+      "description": "40 marks. Challenging scenarios on significant influence, equity accounting, mid-year profit, OCI, goodwill, dividends, impairment and upstream/downstream unrealised profits.",
+      "duration_minutes": 55,
+      "published": true,
+      "questions": [
+        {
+          "id": "a01",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P Co owns 18% of V Co and appoints two directors to V Co's six-member board. It participates in budget and pricing policy. What is the most appropriate treatment of V Co in P Co's consolidated financial statements?",
+          "options": [
+            "Financial asset at FVTPL because ownership is below 20%",
+            "Associate under IAS 28 because there is evidence of significant influence",
+            "Subsidiary under IFRS 10 because P has board representation",
+            "Joint arrangement automatically"
+          ],
+          "answer": 1,
+          "explanation": "Significant influence is based on policy participation, not a rigid 20% voting-right threshold."
+        },
+        {
+          "id": "a02",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P owns 75% of S and 30% of A throughout the year. S reports sales $800k and PAT $160k. A reports sales $500k and PAT $100k. Assume no adjustments. Which amounts from S and A are included in consolidated revenue and in share of associate profit respectively?",
+          "options": [
+            "Revenue $800k; associate profit $30k",
+            "Revenue $600k + $150k; associate profit $30k",
+            "Revenue $800k + $150k; associate profit $0",
+            "Revenue $800k; associate profit $100k"
+          ],
+          "answer": 0,
+          "explanation": "Consolidate 100% of S's sales and show only P's 30% share of A's after-tax profit as a separate line. Parent's own sales would be added separately."
+        },
+        {
+          "id": "a03",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P buys 40% of A for $270k at the start of the year. A earns $100k profit after tax, reports $20k OCI gain, and pays dividends of $30k in total. No other adjustments. What is the closing investment in associate?",
+          "options": [
+            "$306k",
+            "$318k",
+            "$294k",
+            "$312k"
+          ],
+          "answer": 0,
+          "explanation": "Cost 270 + 40%×100 (40) +40%×20 (8) −40%×30 (12) = $306k."
+        },
+        {
+          "id": "a04",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P already has A's retained earnings at acquisition of $100k and at the reporting date of $220k. A paid a $20k dividend during the period, and P owns 30%. If P uses 30% of A's retained-earnings MOVEMENT to calculate the investment, how much extra dividend reduction should P normally deduct?",
+          "options": [
+            "$20k",
+            "$6k",
+            "$0 because the dividend is already reflected in retained earnings movement",
+            "$36k"
+          ],
+          "answer": 2,
+          "explanation": "The post-acquisition retained earnings difference is already after dividends; deducting the dividend again would count it twice."
+        },
+        {
+          "id": "a05",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P acquires 35% of A on 1 October, year-end 31 December. A's annual PAT is $400k earned evenly; an $80k OCI gain is recorded entirely in November. What amounts are recognised in group SOPL and group OCI?",
+          "options": [
+            "PAT $140k and OCI $28k",
+            "PAT $35k and OCI $7k",
+            "PAT $35k and OCI $28k",
+            "PAT $140k and OCI $7k"
+          ],
+          "answer": 2,
+          "explanation": "PAT share 400×3/12×35%=$35k. OCI entirely post-acquisition, so 80×35%=$28k."
+        },
+        {
+          "id": "a06",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P owns 25% of an associate A. P sold goods to A for $120k at a 20% markup on cost. Half remain in A's closing inventory. What amount of unrealised profit must the group eliminate?",
+          "options": [
+            "$12k",
+            "$15k",
+            "$2.5k",
+            "$3k"
+          ],
+          "answer": 2,
+          "explanation": "Total PUP on unsold goods =120×50%×20/120 =10k; group share 25%=2.5k. Downstream Dr cost of sales, Cr investment."
+        },
+        {
+          "id": "a07",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "A sells goods to P for $80k, having incurred cost of $60k. P owns 40% of associate A and still holds one-quarter of these goods. Which consolidation adjustment is correct?",
+          "options": [
+            "Dr Share of profit of associate $2k; Cr Inventories $2k",
+            "Dr COS $5k; Cr Investment in associate $5k",
+            "Dr Share of profit of associate $5k; Cr Inventories $5k",
+            "Eliminate $80k of group sales and costs of sales"
+          ],
+          "answer": 0,
+          "explanation": "PUP $20k×25%=5k; group share 40%=2k. Upstream: reduce associate profit share and group inventory."
+        },
+        {
+          "id": "a08",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P owes its associate A $50k for goods. At reporting date A has a matching trade receivable. What happens in P's consolidated SOFP?",
+          "options": [
+            "Both balances are eliminated in full",
+            "Only 40% is eliminated if P owns 40% of A",
+            "Neither balance is eliminated merely because A is an associate",
+            "A's trade receivable is added line by line to group assets"
+          ],
+          "answer": 2,
+          "explanation": "The associate is not consolidated line by line; balances between parent and associate remain genuine external balances."
+        },
+        {
+          "id": "a09",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P pays $900k for 30% of A. P's share of A's acquisition-date FV identifiable net assets is $750k. How is the $150k excess treated in group financial statements?",
+          "options": [
+            "Record a separate goodwill asset $150k in group SOFP",
+            "Include $150k inside the investment in associate; do not present goodwill separately",
+            "Immediately expense $150k",
+            "Increase the value of A's share capital by $150k"
+          ],
+          "answer": 1,
+          "explanation": "Under IAS 28 goodwill on acquisition is subsumed within the single carrying amount of investment in associate."
+        },
+        {
+          "id": "a10",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P's investment in associate is $15m immediately before recognising its share of A's $60m loss. P owns 30% and has no further obligations or long-term interests. What is the recognised share of loss and closing investment?",
+          "options": [
+            "Loss $18m; investment negative $3m",
+            "Loss $15m; investment $0",
+            "Loss $0; investment $15m",
+            "Loss $18m; investment $0 and liability $3m"
+          ],
+          "answer": 1,
+          "explanation": "Share of loss nominally $18m; recognise only $15m to reduce interest to zero if no additional exposure/obligations; remaining $3m loss is unrecognised."
+        },
+        {
+          "id": "a11",
+          "type": "written",
+          "marks": 10,
+          "prompt": "At 1 January 20X7, P acquired 30% of associate A for $360,000. A's retained earnings at acquisition were $200,000. For year to 31 December, A earned after-tax profit $250,000 and OCI gain $50,000 and paid total dividends $60,000. On acquisition a machine in A had a FV uplift of $100,000, with 5 years remaining useful life, straight line (ignore any deferred tax). At year end P judges the entire associate investment impaired by $15,000. Required: calculate (a) the adjusted P share of A's PAT to be reported in group SOPL (3 marks), (b) P's share of OCI and dividends (2 marks), (c) year-end Investment in Associate in group SOFP (4 marks), and (d) explain treatment of associate goodwill briefly (1 mark). Show workings.",
+          "marking_guide": "A adjusted PAT 250,000−100,000/5=230,000 (1), P share 30%=69,000 (2). OCI 50,000×30%=15,000 (1); dividends 60,000×30%=18,000 (1). SOFP investment 360,000+69,000+15,000−18,000−15,000=411,000 (4: components, arithmetic, conclusion). Goodwill embedded within investment in associate, not separately presented in consolidated goodwill (1)."
+        },
+        {
+          "id": "a12",
+          "type": "written",
+          "marks": 10,
+          "prompt": "P owns 40% of associate A and 80% of subsidiary S throughout 20X8. In December, P sold inventory to A for $150,000 at a 25% markup on COST; 40% of the goods remain in A's inventory. A separately sold inventory to P for $90,000 that originally cost A $60,000; one-third of these goods remains in P's inventory. P's draft SOPL includes $12,000 dividend income received from A, and A reports $200,000 profit after tax for the year (ignore FV and tax effects). At year-end P owes A $25,000 for another trade. Required: (a) Calculate each PUP to be eliminated (4); (b) give the journal directions for upstream and downstream PUP (2); (c) calculate the share of A's profit recognised in group SOPL before and after upstream PUP, and explain handling of dividend income (3); (d) explain treatment of the $25,000 payable (1).",
+          "marking_guide": "Downstream PUP: 150,000×40% remaining×25/125=12,000 total; group share 40%=4,800 (2). Upstream profit 90,000−60,000=30,000; one-third remaining=10,000; group share 40%=4,000 (2). Downstream Dr group COS Cr Investment in A 4,800 (1); upstream Dr Share of profit of A Cr group inventory 4,000 (1). Share of A PAT before upstream PUP 200,000×40%=80,000; after 80,000−4,000=76,000 (2). Remove P's $12,000 dividend from group income (investment reduced under equity method; no double counting) (1). $25,000 remains as a group payable to associate because A is not consolidated line by line (1)."
+        }
+      ]
     }
   ]
 }
