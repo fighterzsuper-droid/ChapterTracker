@@ -769,6 +769,198 @@
           "marking_guide": "8 marks: annual coupon = $4m×5%=$200k; PV 200k×0.926=$185.2k; 200k×0.857=$171.4k; terminal $4.2m×0.794=$3,334.8k; liability $3,691.4k (3). Equity residual $4m−$3,691.4k=$308.6k (1). Finance expense $3,691.4k×8%=$295.312k; closing liability $3,691.4k+$295.312k−$200k=$3,786.712k (2). Equity reserve, not share capital until conversion; fixed equity component not subsequently remeasured (2)."
         }
       ]
+    },
+    {
+      "id": "fr-ifrs3-ifrs10-2026-12-08-a",
+      "title": "FR Business Combinations • IFRS 3 + IFRS 10 • Test A",
+      "topic": "IFRS 3 & IFRS 10 — Business Combinations and Consolidation",
+      "description": "40-mark first exam-standard test: control, consideration, goodwill, full/partial NCI, intra-group adjustments, and group retained earnings. Read the lesson first and submit when ready.",
+      "duration_minutes": 50,
+      "published": true,
+      "questions": [
+        {
+          "id": "bc01",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Parent Co owns 80% of the voting rights of Sub Co and directs its relevant operating and financing decisions. Under IFRS 10, how much of Sub Co's assets and liabilities are included line by line in consolidated statements?",
+          "options": [
+            "80%",
+            "100%",
+            "20%",
+            "None; record the investment at fair value"
+          ],
+          "answer": 1,
+          "explanation": "Control requires consolidation of 100% of the subsidiary's assets and liabilities. NCI represents the 20% not owned by the parent."
+        },
+        {
+          "id": "bc02",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Investor Co holds 40% of another company's shares but has a contractual right to appoint and remove a majority of its board, giving it power over relevant decisions. It also receives variable returns. What is the most appropriate classification?",
+          "options": [
+            "Associate because holding is under 50%",
+            "Ordinary IFRS 9 financial asset",
+            "Subsidiary because Investor Co has power, variable returns, and can affect those returns",
+            "Joint venture automatically"
+          ],
+          "answer": 2,
+          "explanation": "Control is based on power over relevant activities, exposure to variable returns and ability to affect returns, not a rigid 50% threshold."
+        },
+        {
+          "id": "bc03",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P acquires 80% of S's 2 million ordinary shares. P issues one of its own shares for every four S shares acquired. P's share market price at acquisition is $4. What is share consideration?",
+          "options": [
+            "$2,000,000",
+            "$1,600,000",
+            "$400,000",
+            "$800,000"
+          ],
+          "answer": 1,
+          "explanation": "Shares acquired 2m×80%=1.6m; P shares issued 1.6m÷4=0.4m; FV 0.4m×$4=$1.6m."
+        },
+        {
+          "id": "bc04",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "A parent promises $121,000 of deferred acquisition consideration, payable in two years. The relevant discount rate is 10%. What amount enters consideration transferred at the acquisition date?",
+          "options": [
+            "$121,000",
+            "$133,100",
+            "$100,000",
+            "$110,000"
+          ],
+          "answer": 2,
+          "explanation": "Present value = $121,000÷1.10²=$100,000."
+        },
+        {
+          "id": "bc05",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Which cost is normally EXCLUDED from IFRS 3 consideration when computing goodwill?",
+          "options": [
+            "Acquisition-date FV of a contingent cash payment",
+            "PV of deferred cash consideration",
+            "Fair value of the parent's shares issued",
+            "Professional and due-diligence fees of acquiring the subsidiary"
+          ],
+          "answer": 3,
+          "explanation": "Acquisition-related professional fees are expensed in profit or loss; share issuance costs are treated separately as a deduction from equity."
+        },
+        {
+          "id": "bc06",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P acquires 80% of S for consideration $1,300,000. S's net identifiable assets at acquisition FV are $1,000,000, and the fair value of the 20% NCI is $250,000. What is goodwill?",
+          "options": [
+            "$300,000",
+            "$550,000",
+            "$500,000",
+            "$1,550,000"
+          ],
+          "answer": 1,
+          "explanation": "Goodwill = consideration 1,300,000 + FV NCI 250,000 − 100% net assets 1,000,000 = $550,000."
+        },
+        {
+          "id": "bc07",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "Use the same consideration of $1,300,000, net assets of $1,000,000 and P ownership of 80%, but measure NCI at proportionate share of net assets. What is goodwill?",
+          "options": [
+            "$500,000",
+            "$550,000",
+            "$300,000",
+            "$1,100,000"
+          ],
+          "answer": 0,
+          "explanation": "NCI 20%×1,000,000=$200,000; goodwill =1,300,000+200,000−1,000,000=$500,000."
+        },
+        {
+          "id": "bc08",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P's initial deferred consideration liability is $110,000 at a 10% discount rate, with payment still outstanding after one year. What is the first-year unwinding of discount?",
+          "options": [
+            "$0, because payment is not yet made",
+            "$12,100 charged as goodwill",
+            "$11,000 finance expense",
+            "$11,000 recognised in OCI"
+          ],
+          "answer": 2,
+          "explanation": "Unwind opening liability 110,000×10%=$11,000; debit finance expense and credit the deferred consideration liability."
+        },
+        {
+          "id": "bc09",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "On acquisition S's plant is uplifted by $200,000 to fair value. The remaining useful life is 5 years, straight-line, and one full year has passed. What is the remaining FV uplift for group PPE?",
+          "options": [
+            "$200,000",
+            "$160,000",
+            "$40,000",
+            "$240,000"
+          ],
+          "answer": 1,
+          "explanation": "Extra depreciation is $200,000/5=$40,000; the uplift remaining after a year is $160,000."
+        },
+        {
+          "id": "bc10",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P sells goods to S for $125,000, marking up their cost by 25%. All goods remain in S's closing inventory at year end. What is unrealised profit (PUP) to eliminate?",
+          "options": [
+            "$31,250",
+            "$25,000",
+            "$100,000",
+            "$20,000"
+          ],
+          "answer": 1,
+          "explanation": "Selling price = 125% of original cost. PUP =125,000×25/125=$25,000; reduce inventory and parent's group retained earnings."
+        },
+        {
+          "id": "bc11",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "P's trade receivables include $70,000 due from S, with a matching S trade payable of $70,000. What consolidation adjustment is needed?",
+          "options": [
+            "Increase goodwill by $70,000",
+            "Deduct $70,000 from consolidated receivables and $70,000 from consolidated payables",
+            "Deduct $70,000 from consolidated profit twice",
+            "Keep both balances because the companies are legally distinct"
+          ],
+          "answer": 1,
+          "explanation": "From a group perspective no external amount is owed; eliminate the intra-group receivable and payable."
+        },
+        {
+          "id": "bc12",
+          "type": "mcq",
+          "marks": 2,
+          "prompt": "A subsidiary's own retained earnings increased from $400,000 at acquisition to $680,000 at the reporting date, with no dividends or other adjustments. Parent owns 75%. How much of this increase belongs in group retained earnings?",
+          "options": [
+            "$680,000",
+            "$280,000",
+            "$210,000",
+            "$510,000"
+          ],
+          "answer": 2,
+          "explanation": "Post-acquisition profit = $680,000−$400,000=$280,000; parent's share 75%=$210,000. The subsidiary's whole closing retained earnings must not be added."
+        },
+        {
+          "id": "bc13",
+          "type": "written",
+          "marks": 8,
+          "prompt": "Briar Co acquired 75% of Maple Co's 4 million $1 shares on 1 January 20X8. Consideration: cash $4.5m immediately; one Briar share for every 3 Maple shares ACQUIRED (Briar's market price $3); deferred cash $1.21m payable in 2 years at 10% discount rate; contingent consideration at acquisition-date FV $0.4m. Briar also paid $0.12m in acquisition advisory fees. Maple's acquisition-date share capital was $4m, retained earnings $1.9m, plant fair-value uplift $0.6m and a reliably measurable present contingent liability at FV $0.2m. NCI is measured at its $1.9m fair value. Ignore deferred tax.\n\nRequired (8 marks): (a) Calculate total consideration including all its components, explaining the treatment of advisory fees. (5) (b) Calculate the FV of net assets acquired. (1) (c) Calculate goodwill. (2).",
+          "marking_guide": "Cash $4.5m (1); shares acquired 3m, one Briar per three = 1m shares×$3=$3m (1); PV deferred $1.21m/1.1²=$1m (1); contingent $0.4m (1); advisory fee $0.12m expensed, excluded (1); total $8.9m. FV net assets $4m+$1.9m+$0.6m−$0.2m=$6.3m (1); Goodwill $8.9m+$1.9m−$6.3m=$4.5m (2: setup and result)."
+        },
+        {
+          "id": "bc14",
+          "type": "written",
+          "marks": 8,
+          "prompt": "P owns 80% of S throughout 20X8, using FV NCI. At 31 December 20X8 P's separate retained earnings are $4m; S's retained earnings were $1m at acquisition and $1.5m at the reporting date. S's plant was uplifted by $250,000 on acquisition, with a remaining 5-year useful life (one full year since acquisition). During 20X8 S sold goods to P for $150,000 at a 25% MARKUP ON COST. One-third remains in P's inventory. NCI at acquisition FV was $700,000. There is no goodwill impairment. P and S also have a $90,000 matching intra-group receivable/payable.\n\nRequired (8 marks): (a) Calculate adjusted post-acquisition profit of S. (3) (b) Calculate group retained earnings. (2) (c) Calculate year-end NCI. (2) (d) Explain treatment of the $90,000 intra-group balance. (1).",
+          "marking_guide": "Change in S RE $0.5m; less FV extra depreciation $0.25m/5=$0.05m; less PUP $0.15m×1/3×25/125=$0.01m => adjusted post-acquisition $0.44m (3). Group RE $4m +80%×$0.44m=$4.352m (2). NCI $0.7m+20%×$0.44m=$0.788m (2). Eliminate $0.09m intra-group receivable and payable in full (1)."
+        }
+      ]
     }
   ]
 }
